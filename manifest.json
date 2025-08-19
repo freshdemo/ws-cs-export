@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Bank Transactions Exporter",
+  "version": "1.0",
+  "description": "Scrape banking transactions from the DOM and export as CSV.",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Export Transactions"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
+
